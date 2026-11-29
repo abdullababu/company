@@ -1,0 +1,29 @@
+#main_title{
+	text-align: center;
+	background-color: #333;
+	color: #fff;
+	padding: 50px;
+	font-weight: 700;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+}
+.box h2{
+	float: left;
+}
+
+.box button{
+	float: right;
+}
+.container{
+	margin-top: 20px;
+}
+
+.red{
+	text-align: center;
+	color: red;
+}
+
+.green{
+	text-align: center;
+	color: green;
+}
